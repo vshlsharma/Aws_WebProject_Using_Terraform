@@ -1,0 +1,21 @@
+# Downloaded Terraform dependencies
+**/.terraform/*
+
+# State and state backups
+*.tfstate
+*.tfstate.*
+state-backup*.json
+
+# Saved plans
+*.tfplan
+tfplan
+
+# Logs
+crash.log
+crash.*.log
+terraform-debug.log
+
+# Private inputs and local credentials
+secrets.tfvars
+*.secret.tfvars
+.env
